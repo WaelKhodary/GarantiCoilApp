@@ -796,18 +796,18 @@ function calculate() {
         totalVolume * density;
 
     const chemicalCost =
-        chemicalWeight * (chemicalPrice * 1.20);
+        chemicalWeight * (chemicalPrice * 1);
 
 
     // Steel calculation
 
     const upperSteelCost =
         upperSize * steelCoefficient * 7.85 *
-        upperPrice*1.20 / 1000;
+        upperPrice*1 / 1000;
 
     const lowerSteelCost =
         lowerSize * steelCoefficient * 7.85 *
-        (lowerPrice*1.20) / 1000;
+        (lowerPrice*1) / 1000;
 
 
     // Final price
